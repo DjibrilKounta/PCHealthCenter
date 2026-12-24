@@ -2,6 +2,12 @@
 
 [Résumé](RESUME.md) · [Exigences](PRD.md)
 
+## Environnement de développement
+
+Développer et compiler WPF sous Windows 11 avec Visual Studio. Vérifier l’installation dans Windows Sandbox et les mises à jour persistantes dans Hyper-V. Contrôler les mesures matérielles sur le PC physique.
+
+[Guide commun](../ENVIRONMENT.md) · Depuis Ubuntu après migration, consulter `/mnt/c/Codex/Projects/ENVIRONMENT.md`.
+
 ## Socle local
 
 - Windows 11, C# sur .NET LTS, WPF et XAML. CommunityToolkit.Mvvm pour les propriétés observables et les commandes.
