@@ -10,11 +10,15 @@ Chaque titre numéroté donne l’objectif et le titre de la carte. Copier les t
 
 ### PC01 — Créer le collecteur de volume en C#
 
+- **Vérification DevOps** — Activer la CI Windows et vérifier qu’un test xUnit en échec bloque la livraison.
+
 - **Décision métier** — La lecture fonctionne avec un compte Windows standard.
 - **Technique à expliquer** — DriveInfo, octets, conversions et gestion des exceptions.
 - **Critères d’acceptation** — Comparer la valeur à celle de Windows dans la même unité. Simuler un volume absent sans afficher zéro.
 
 ### PC02 — Afficher une carte WPF reliée au collecteur
+
+- **Vérification DevOps** — Ajouter la compilation WPF en Release au contrôle Windows.
 
 - **Décision métier** — La carte doit distinguer valeur et indisponibilité.
 - **Technique à expliquer** — XAML, liaison de données et ViewModel avec CommunityToolkit.Mvvm.
@@ -67,6 +71,8 @@ Chaque titre numéroté donne l’objectif et le titre de la carte. Copier les t
 ## Première diffusion
 
 ### PC10 — Préparer la première version libre
+
+- **Vérification DevOps** — Vérifier le paquet du brouillon de release et sa somme SHA-256. Tester hors ligne en compte standard dans Sandbox et vérifier la mise à jour dans Hyper-V avant publication.
 
 - **Décision métier** — La première diffusion reste en lecture seule.
 - **Technique à expliquer** — Ressources RESX, contraste élevé, licence, distribution et matrice de compatibilité.
