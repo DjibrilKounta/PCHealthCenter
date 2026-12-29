@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/PCHealthCenter.Console/PCHealthCenter.Console.csproj" />
+  <Project Path="src/PCHealthCenter.Core/PCHealthCenter.Core.csproj" />
+  <Project Path="tests/PCHealthCenter.Tests/PCHealthCenter.Tests.csproj" />
+</Solution>
