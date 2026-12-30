@@ -1,0 +1,25 @@
+name: Windows CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Windows / .NET 11
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '11.0.x'
+      - run: dotnet restore PCHealthCenter.slnx
+      - run: dotnet build PCHealthCenter.slnx -c Release --no-restore
+      - run: dotnet test --solution PCHealthCenter.slnx -c Release --no-build
