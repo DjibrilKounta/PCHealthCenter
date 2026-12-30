@@ -47,7 +47,7 @@ public class VolumeCollectorTests
         var result = new VolumeCollector(reader).Collect(@"Z:\");
 
         Assert.Null(result.Volume);
-        Assert.Equal(VolumeError.ReadFailed, result.Error);
+        Assert.Equal(VolumeError.Unavailable, result.Error);
     }
 
     [Fact]
